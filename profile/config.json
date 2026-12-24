@@ -1,0 +1,46 @@
+{
+  "username": "dang0812n-source",
+  "name": "Akumaa",
+  "role": "Grade 9 Informatics student & competitive C++ programmer",
+  "location": "Vinh, Nghe An",
+  "avatar": "profile/avatar.jpg.png",
+  "about": [
+    {
+      "message": "prep for HSG9 Informatics Olympiad & interactive web labs",
+      "date": "today"
+    },
+    {
+      "message": "study network security fundamentals, CLI utilities & encoding schemes",
+      "date": "this week"
+    },
+    {
+      "message": "Add a shipped milestone (edit profile/config.json)",
+      "date": "last month"
+    },
+    {
+      "message": "Add when you started coding (edit profile/config.json)",
+      "date": "year"
+    }
+  ],
+  "stack": [
+    "C++",
+    "Python",
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "VS Code",
+    "MinGW-w64",
+    "Code::Blocks",
+    "Git",
+    "GitHub",
+    "Windows 11",
+    "Linux CLI"
+  ],
+  "projects": [],
+  "links": {
+    "instagram": "",
+    "github": "https://github.com/dang0812n-source",
+    "linkedin": "",
+    "email": "dang0812n@gmail.com"
+  }
+}
