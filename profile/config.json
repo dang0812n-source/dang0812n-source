@@ -4,14 +4,13 @@
   "role": "C++ Programmer",
   "location": "Nghe An, Vietnam",
   "avatar": "profile/avatar.jpg",
-  "accent": "#D5AE60",
   "about": [
     {
       "message": "prep for HSG9 Informatics Olympiad & interactive web labs",
       "date": "today"
     },
     {
-      "message": "study network security fundamentals, CLI utilities & encoding schemes",
+      "message": "study network security fundamentals, CLI utilities & encoding",
       "date": "this week"
     }
   ],
@@ -20,13 +19,8 @@
     "Git",
     "GitHub"
   ],
-  "projects": [],
-  "social": {
-    "github": "https://github.com/dang0812n-source"
-  },
-  "labels": {
-    "systemStatus": "SYSTEM STATUS: ONLINE",
-    "network": "NETWORK: CONNECTED",
-    "identity": "IDENTITY: DEVELOPER"
+  "goal": {
+    "title": "MỤC TIÊU CỦA MÌNH",
+    "target": "HỌC VIỆN AN NINH NHÂN DÂN"
   }
 }

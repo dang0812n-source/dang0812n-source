@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="250" viewBox="0 0 1280 250" role="img" aria-label="Personal goal">
+<title>Personal goal</title>
+<style>
+@font-face{font-family:JetBrains;src:url(data:font/woff2;base64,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) format('woff2')}
+@font-face{font-family:JetBrainsExt;src:url(data:font/woff2;base64,d09GMgABAAAAAAKUABAAAAAABaQAAAI6AAEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGhQbHhwoBmA/U1RBVF4APBEICkRbCwgAATYCJAMIBCAFhD4HIAwHG50EyC4G7Bb5VGY5ZLbbmDF5LDM15Q/LRTz8//6g3+feN4AVikKdBKhOFFY302Th/7e5ZjokoWIHKDf3U+jGrn2C/LX5AeHifje2jMPAPcaAA6MJx0Fs8ZLaOnvqJuiLztoiIQYyNnhZFsjGgCIfS7sosQkachgApNsUQX2lrggvCYkRtiJQHRAKqar5lhg/8XyFhgJKkOCOOkpPR7uGM+jBSV+RFscuFUg7VwhM03+KlTYZDRJVAAQATB0At7U2pv/+R/4X3VuLk++fkzqmV2itghAqS6gvo720bVPAAltOJqKW0FFDFWUhRW0QyEhRxC7SdSRxMVaCuAsS8mUrmF/ojIpzIWltzIPuXH4qbwtAiJJaIIOKSKiDpoACkKhcpdqqaiuqLqw6f1l74Zka7tO67413XH9ZrztvR8+YGpcHfSjr3Jo3l93/BwJpYPH/xUPbVvWHf6+c82d4/ejCEXj96sEXH8uKaWv+hIoSCP7pp8UJ+O81BD8y0mJvGwSyqSpmqggAkCRUs1MWRRVc92vT0NwbmtR0j2bD7aGF7jbSCpqaTirqqq0sqK4hLdR0j9ZSXdUvVVtVzEVSUuaASYmQ7cEV8gXYkYtZNCmUMS5IhszN5fIVEpJ259KMEMmgvnrqq48+dQ9NCbVCqwwzlWUHz4bywOQeyf3pjhHqq/dsprX5Ai58+S3NppGIy8bQGAUWIJqBOtuMsZyx1Usvm4RYoKAsrENSS0DVZd9gLHN1ZWwQ4pdDLxUDAAAA) format('woff2')}
+.txt{font-family:JetBrains,JetBrainsExt,monospace;fill:#17291F}
+.text{fill:#17291F}.muted{fill:#607568}.green{fill:#287B52}.gold{fill:#A97820}
+.panel{fill:#F7FAF6;stroke:#CEDBCF;stroke-width:2}
+.wave{animation:wave 12s cubic-bezier(.22,1,.36,1) infinite;animation-delay:var(--delay,0s);transform-box:fill-box;transform-origin:center}
+.scan{animation:scan 12s cubic-bezier(.22,1,.36,1) infinite}
+.branch{animation:draw-line 12s cubic-bezier(.22,1,.36,1) infinite}
+.cursor{animation:cursor 1s steps(2,end) infinite}
+.cursor{transform-box:fill-box;transform-origin:center}
+.circuit{animation:circuit-drift 18s ease-in-out infinite alternate}
+.typing-line{opacity:0}
+.typing-line-1{animation:type-one 12s ease-in-out infinite;opacity:1}
+.typing-line-2{animation:type-two 12s ease-in-out infinite}
+.typing-line-3{animation:type-three 12s ease-in-out infinite}
+.radar-sweep{transform-origin:1120px 138px;animation:radar-turn 14s linear infinite}
+.goal-shine{animation:goal-shine 8s cubic-bezier(.22,1,.36,1) infinite}
+.current-step{animation:step-pulse 3s ease-in-out infinite}
+.terminal-cursor{animation:cursor 1s steps(2,end) infinite}
+@keyframes wave{0%,20%{opacity:1;transform:scale(1)}21%{opacity:.16;transform:scale(.78)}43%,88%{opacity:1;transform:scale(1)}100%{opacity:.58;transform:scale(.98)}}
+@keyframes scan{0%,20%{opacity:0;transform:translateX(-650px)}43%{opacity:.32;transform:translateX(650px)}50%,100%{opacity:0;transform:translateX(700px)}}
+@keyframes draw-line{0%,20%{stroke-dashoffset:300}43%,100%{stroke-dashoffset:0}}
+@keyframes cursor{50%{opacity:0}}
+@keyframes circuit-drift{from{transform:translateX(-7px)}to{transform:translateX(7px)}}
+@keyframes type-one{0%,26%{opacity:1;clip-path:inset(0 0 0 0)}32%,100%{opacity:0;clip-path:inset(0 0 0 100%)}}
+@keyframes type-two{0%,27%{opacity:0;clip-path:inset(0 100% 0 0)}34%,60%{opacity:1;clip-path:inset(0 0 0 0)}66%,100%{opacity:0;clip-path:inset(0 0 0 100%)}}
+@keyframes type-three{0%,60%{opacity:0;clip-path:inset(0 100% 0 0)}67%,92%{opacity:1;clip-path:inset(0 0 0 0)}98%,100%{opacity:0;clip-path:inset(0 0 0 100%)}}
+@keyframes radar-turn{to{transform:rotate(360deg)}}
+@keyframes goal-shine{0%,45%{transform:translateX(-620px);opacity:0}55%{opacity:.35}72%{transform:translateX(620px);opacity:0}100%{transform:translateX(620px);opacity:0}}
+@keyframes step-pulse{0%,100%{opacity:.65}50%{opacity:1}}
+@media(prefers-reduced-motion:reduce){.wave,.scan,.branch,.cursor,.circuit,.typing-line,.radar-sweep,.goal-shine,.current-step,.terminal-cursor{animation:none!important;opacity:1!important;transform:none!important;stroke-dashoffset:0!important;clip-path:none!important}.scan,.goal-shine{opacity:0!important}.typing-line{opacity:0!important}.typing-line-1{opacity:1!important}.radar-sweep{opacity:.5!important}}
+</style>
+<rect class="panel" x="1" y="1" width="1278" height="248" rx="20"/>
+<text x="56" y="58" class="txt gold " font-size="28" font-weight="400" letter-spacing="0" text-anchor="start">MỤC TIÊU CỦA MÌNH</text><defs><linearGradient id="goal-shine-gradient"><stop offset="0" stop-color="#F7FAF6" stop-opacity="0"/><stop offset=".5" stop-color="#A97820" stop-opacity=".9"/><stop offset="1" stop-color="#F7FAF6" stop-opacity="0"/></linearGradient><mask id="goal-shine-mask"><rect width="1280" height="250" fill="black"/><text x="640" y="132" text-anchor="middle" font-family="JetBrains,monospace" font-size="31" font-weight="700" fill="white">HỌC VIỆN AN NINH NHÂN DÂN</text></mask></defs><text x="640" y="132" class="txt text " font-size="31" font-weight="700" letter-spacing="0" text-anchor="middle">HỌC VIỆN AN NINH NHÂN DÂN</text><rect x="270" y="90" width="740" height="62" fill="url(#goal-shine-gradient)" mask="url(#goal-shine-mask)" class="goal-shine"/><g fill="none" stroke="#CEDBCF" stroke-width="2"><circle cx="1120" cy="138" r="62"/><circle cx="1120" cy="138" r="42"/><circle cx="1120" cy="138" r="22"/><path d="M1045 138h150M1120 63v150"/></g><path d="M1120 138L1120 69A69 69 0 0 1 1189 138Z" fill="#287B52" opacity=".12"/><path d="M1120 138V69" stroke="#A97820" stroke-width="3" class="radar-sweep"/><circle cx="1120" cy="138" r="4" fill="#A97820"/>
+</svg>
