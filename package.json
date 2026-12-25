@@ -6,7 +6,8 @@
   "scripts": {
     "fetch": "node profile/fetch.mjs",
     "render": "node profile/render.mjs",
-    "preview": "node profile/preview-server.mjs"
+    "build": "npm run fetch && npm run render",
+    "preview": "node profile/preview.mjs"
   },
   "dependencies": {
     "@fontsource/jetbrains-mono": "5.3.1",
